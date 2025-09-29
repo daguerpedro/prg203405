@@ -10,7 +10,7 @@ file(GLOB_RECURSE SOURCES "src/*.cpp")
 add_executable(${PROJECT_NAME} ${SOURCES})
 
 # includes
-target_include_directories(${PROJECT_NAME} PUBLIC src src/classes)
+target_include_directories(${PROJECT_NAME} PUBLIC src)
 
 # Definir o padrão de C e C++
 set(CMAKE_C_STANDARD 23)
